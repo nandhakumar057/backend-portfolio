@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Skills | Nandhakumar</title>
+  <meta name="description" content="Technical skills and tools used by Nandhakumar." />
+  <link rel="stylesheet" href="css/styles.css" />
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="logo" aria-hidden="true"></span>
+        <span>
+          <div class="brand-title">Nandhakumar</div>
+          <div class="brand-sub">Software Developer</div>
+        </span>
+      </a>
+
+      <nav class="nav" data-nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="skills.html">Skills</a>
+        <a href="projects.html">Projects</a>
+        <a href="experience.html">Experience</a>
+        <a href="education.html">Education</a>
+        <a href="resume.html">Resume</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="button" href="projects.html">View Projects</a>
+        <a class="button primary" href="contact.html">Hire Me</a>
+        <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" data-nav-toggle>☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container">
+      <section class="hero">
+        <div class="hero-inner">
+          <div class="kicker">Skills</div>
+          <h1 class="title">Tools I use to ship dependable software.</h1>
+          <p class="subtitle">Update these lists to match your real stack. Keep it short and relevant to the roles you want.</p>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Core Skills</h2>
+        <div class="pills">
+          <span class="pill">HTML</span>
+          <span class="pill">CSS</span>
+          <span class="pill">JavaScript</span>
+          <span class="pill">TypeScript</span>
+          <span class="pill">React</span>
+          <span class="pill">Node.js</span>
+          <span class="pill">REST APIs</span>
+          <span class="pill">SQL</span>
+          <span class="pill">Git</span>
+          <span class="pill">Testing</span>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>What I’m Good At</h2>
+        <div class="grid cols-2">
+          <div class="card">
+            <h3>Frontend Engineering</h3>
+            <p>Accessible UI, responsive layouts, and performance-minded UX.</p>
+          </div>
+          <div class="card">
+            <h3>Backend Engineering</h3>
+            <p>API design, data modeling, auth flows, and reliability.</p>
+          </div>
+          <div class="card">
+            <h3>Code Quality</h3>
+            <p>Readable code, helpful PRs, and pragmatic testing.</p>
+          </div>
+          <div class="card">
+            <h3>Delivery</h3>
+            <p>Scoping, estimation, and iterative releases.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>Next</h2>
+        <p>Want to see these skills applied? Explore my projects or view my resume.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="projects.html">Projects</a>
+          <a class="button" href="resume.html">Resume</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© <span id="year"></span> Nandhakumar.</div>
+      <div class="footer-links">
+        <a href="resume.html">Resume</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+    <script>
+      document.getElementById('year').textContent = String(new Date().getFullYear());
+    </script>
+  </footer>
+</body>
+</html>
